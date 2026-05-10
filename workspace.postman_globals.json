@@ -1,0 +1,111 @@
+{
+	"id": "24c6efa9-b46f-432b-8942-711a62ae6508",
+	"values": [
+		{
+			"key": "mykey",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mytoken",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "boardname",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "board_name",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "idboard",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "listname",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "listid",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "cardname",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "cardid",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "checklist-id",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "checkitem-name",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "Board_name",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "board_id",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "checkitem_name",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "checklist_id",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "checkitem_id",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "cardName",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"name": "Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2025-06-02T04:30:13.052Z",
+	"_postman_exported_using": "Postman/11.47.4"
+}
